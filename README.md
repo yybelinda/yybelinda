@@ -25,8 +25,13 @@
 | [`ftf-to-sl`](https://github.com/yybelinda/ftf-to-sl) | From flame transfer functions to Stuart–Landau oscillators: parameter extraction + (K, ζ) applicability maps for swirl-combustor limit cycles |
 | [`microgt-combustor-1d`](https://github.com/yybelinda/microgt-combustor-1d) | 1D preliminary design suite for micro gas turbine combustors: mission profile → cycle → geometry → airflow split → swirler/nozzle → wall thermal network → materials — 📖 [design report](https://doi.org/10.5281/zenodo.22784135) with a fully worked 80 N example |
 | [`cooling_stack`](https://github.com/yybelinda/cooling_stack) | Modular liner-cooling design tool for small gas-turbine combustors: serial-path modules (backside convection → ribbed channel → impingement → film rows) → bisection energy-balance solver with coolant heat-up → dP budget → automatic advice layer — 14 regression tests with fixed numerical anchors |
+| [`interception-chain-game`](https://github.com/yybelinda/interception-chain-game) | Point-defense vs UAV swarm raids: a playable research model in a single HTML file — F2T2EA series-reliability chain (Swerling I detection, range-Gaussian kill), 200× Monte-Carlo batch runs reproduce the companion preprint's tables |
+
 
 ## 📄 Publications & reports
+
+- **An F2T2EA Series-Reliability Framework for Evaluating Point-Defense Interception Effectiveness against UAV Swarms** (preprint)  
+  Yang Yang [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961365.svg)](https://doi.org/10.5281/zenodo.24961365)
 
 - **Singular spectrum analysis of transient heat release in a premixed swirling combustor** (preprint)  
   Yang Yang [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22741569.svg)](https://doi.org/10.5281/zenodo.22741569)
