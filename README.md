@@ -39,6 +39,17 @@
 - **One-Dimensional Design of a Reverse-Flow Annular Combustor for a Micro Turbojet Engine: Methodology and Worked Example** (technical report)  
   Yang Yang [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22784135.svg)](https://doi.org/10.5281/zenodo.22784135)
 
+### Thermoacoustic Network Technical Report (2026)
+ 
+**Low-Order Network Analysis of Thermoacoustic Stability in a Gas Turbine Combustor: Validation, Uncertainty Quantification, and Single-Head Application**
+ 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25622276-blue)](https://doi.org/10.5281/zenodo.25622276)
+ 
+Technical report. A zero-fit-parameter modal network reproduces the Matveev Rijke-tube
+instability boundary within ±10% (34 points); Saltelli/Sobol ranking shows damping
+dominates the margin; applied to an industrial single-head combustor with own LES-DRBS
+identified resonance-type FTF (248 Hz) — stable with median gain margin 14.3×
+(90% band [11.6, 17.0]×). Implementation: [thermoacnet](https://github.com/yybelinda/thermoacnet).
 
 ## Toolkit
 
